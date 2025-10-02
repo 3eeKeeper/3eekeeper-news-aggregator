@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3eeKeeper News Aggregator - Latest News from Top Sources</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📰 3eeKeeper News Aggregator</h1>
+            <p class="tagline">Latest news from top sources worldwide</p>
+        </div>
+    </header>
+
+    <nav class="filters">
+        <div class="container">
+            <div class="filter-group">
+                <label for="sourceFilter">Source:</label>
+                <select id="sourceFilter">
+                    <option value="all">All Sources</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="categoryFilter">Category:</label>
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="Top Stories">Top Stories</option>
+                    <option value="World">World</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Technology">Technology</option>
+                    <option value="Business">Business</option>
+                    <option value="Politics">Politics</option>
+                    <option value="Sports">Sports</option>
+                    <option value="News">News</option>
+                </select>
+            </div>
+            <button id="refreshBtn" class="refresh-btn">
+                <span class="refresh-icon">↻</span> Refresh
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div id="loadingIndicator" class="loading">
+            <div class="spinner"></div>
+            <p>Loading latest news...</p>
+        </div>
+
+        <div id="errorMessage" class="error-message" style="display: none;">
+            <p>Failed to load news. Please try again.</p>
+            <button onclick="location.reload()">Retry</button>
+        </div>
+
+        <div id="newsGrid" class="news-grid"></div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 3eeKeeper News Aggregator | Powered by RSS Feeds</p>
+            <p class="disclaimer">All articles belong to their respective sources. Click to visit original articles.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
