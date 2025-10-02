@@ -1,6 +1,11 @@
 # 3eeKeeper News Aggregator
 
-A modern, browser-based news aggregator that pulls the latest news from major news providers without requiring any API keys. The application uses RSS feeds from trusted news sources to deliver real-time news updates.
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-18-339933?logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-4.x-000000?logo=express&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+A modern, browser-based news aggregator that pulls the latest news from major news providers without requiring any API keys. Built with Node.js, Express, and Docker for easy deployment. The application uses RSS feeds from trusted news sources to deliver real-time news updates.
 
 ## Features
 
